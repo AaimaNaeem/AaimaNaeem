@@ -9,10 +9,10 @@
 
 ### Projects
 
-- **[MyScanny](https://myscanny.com/)**: QR code pages for local businesses
-- **[Jessica's Room](https://jessicasroom.co.uk/)**: custom online gift voucher system · `WordPress` `Stripe`
+- **[MyScanny](https://myscanny.com/)**: QR code pages for local businesses · `WordPress` `Crocoblock` `PHP` `GoCardless`
+- **[Jessica's Room](https://jessicasroom.co.uk/)**: custom online gift voucher system · `WordPress` `Elementor` `Stripe`
 - **[The Image to Text](https://theimagetotext.com/)**: extracts text from images, with PDF and document conversion tools · `Blade`
-- **[PDF Convertly](https://pdfconvertly.com/)**: online PDF conversion tool
+- **[PDF Convertly](https://pdfconvertly.com/)**: online PDF conversion tool · `Blade` `Bootstrap` `JavaScript`
 - **[ChampX Image to Text](https://champximagetotext.com/)**: extracts text from images in multiple languages · `JavaScript`
 - **Image Translator**: web tool for translating text in images · `Blade`
 - **Password Generator**: web tool for generating passwords · `Blade`
