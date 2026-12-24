@@ -9,8 +9,10 @@
 
 ### Projects
 
+- **[MyScanny](https://myscanny.com/)** (latest): one QR code that gives a local business's customers its menu, ordering, booking and contact links on a single page
+- **[The Image to Text](https://theimagetotext.com/)**: extracts text from images, with PDF and document conversion tools · `Blade`
+- **[PDF Convertly](https://pdfconvertly.com/)**: online PDF conversion tool
 - **[ChampX Image to Text](https://champximagetotext.com/)**: extracts text from images in multiple languages · `JavaScript`
-- **Advanced Image to Text**: image-to-text web tool · `Blade`
 - **Image Translator**: web tool for translating text in images · `Blade`
 - **Password Generator**: web tool for generating passwords · `Blade`
 
