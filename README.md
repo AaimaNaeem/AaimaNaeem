@@ -9,7 +9,7 @@
 
 ### Projects
 
-- **[MyScanny](https://myscanny.com/)**: all of a business's links in one place, from menu and bookings to socials, with a single QR code · `Crocoblock` `PHP` `GoCardless`
+- **[MyScanny](https://myscanny.com/)**: all of a business's links in one place, with a single QR code · `Crocoblock` `PHP` `GoCardless`
 - **[Jessica's Room](https://jessicasroom.co.uk/)**: custom online gift voucher system · `Elementor` `Stripe`
 - **[The Image to Text](https://theimagetotext.com/)**: extracts text from images, with PDF and document conversion tools · `Blade`
 - **[PDF Convertly](https://pdfconvertly.com/)**: online PDF conversion tool · `Blade` `Bootstrap` `JavaScript`
