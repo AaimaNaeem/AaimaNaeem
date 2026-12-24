@@ -5,6 +5,7 @@
 - 💼 4+ years of experience, contributing to **60+ production websites and web applications**
 - 🔭 I build responsive websites with **WordPress, Elementor and Crocoblock**
 - 💻 I also develop frontends with **Vue.js, JavaScript and Tailwind CSS**
+- 🔗 I integrate **REST APIs, CRMs and other third-party services** into websites and web apps
 
 ### Projects
 
@@ -16,15 +17,8 @@
 ### Certifications
 
 - [Azure AI Fundamentals](https://www.credly.com/badges/b68a540b-171a-44f1-a34a-ce92f733faa5), Microsoft
-- [Programming with JavaScript](https://www.coursera.org/account/accomplishments/verify/7BZSK7RPZMKQ), Meta
-- [Animation with JavaScript and jQuery](https://www.coursera.org/account/accomplishments/verify/RZCLGZPN2AL6), University of California, Davis
-
-### Connect with me
-
-<p>
-  <a href="https://www.linkedin.com/in/aaima-naeem/"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" title="LinkedIn" width="36" height="36"></a>&nbsp;
-  <a href="mailto:aaima.naeem123@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" title="Email" width="36" height="36"></a>
-</p>
+- [Programming with JavaScript](https://www.coursera.org/account/accomplishments/verify/7BZSK7RPZMKQ), Meta (Coursera)
+- [Animation with JavaScript and jQuery](https://www.coursera.org/account/accomplishments/verify/RZCLGZPN2AL6), University of California, Davis (Coursera)
 
 ### Languages and Tools
 
@@ -42,7 +36,6 @@
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" title="WooCommerce" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/stripe/635BFF" alt="Stripe" title="Stripe" width="40" height="40">&nbsp;
   <img src="https://avatars.githubusercontent.com/u/790629?s=80" alt="GoCardless" title="GoCardless" width="40" height="40">&nbsp;
-  <img src="https://cdn.simpleicons.org/axios/7C5CF0" alt="Axios" title="Axios" width="40" height="40">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="40" height="40">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/github/7D8590" alt="GitHub" title="GitHub" width="40" height="40">&nbsp;
