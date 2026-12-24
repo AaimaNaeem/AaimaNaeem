@@ -1,6 +1,6 @@
 # Hi 👋, I'm Aaima Naeem
 
-### Web Developer at Webwiso
+### Web Developer at [Webwiso](https://www.webwiso.com/) (part of Vayanis Design LTD)
 
 - 💼 4+ years of experience, contributing to **60+ production websites and web applications**
 - 🔭 I build responsive websites with **WordPress, Elementor and Crocoblock**
