@@ -2,14 +2,15 @@
 
 ### Web Developer at [Webwiso](https://www.webwiso.com/) (part of Vayanis Design LTD)
 
-- 💼 4+ years of experience, contributing to **60+ production websites and web applications**
+- 💼 4+ years of experience, contributing to **70+ production websites and web applications**
 - 🔭 I build responsive websites with **WordPress, Elementor and Crocoblock**
 - 💻 I also develop with **Vue.js, JavaScript, jQuery, Tailwind CSS, PHP and MySQL**
 - 🔗 I integrate **REST APIs, CRMs and other third-party services** into websites and web apps
 
 ### Projects
 
-- **[MyScanny](https://myscanny.com/)** (latest): one QR code that gives a local business's customers its menu, ordering, booking and contact links on a single page
+- **[MyScanny](https://myscanny.com/)**: QR code pages for local businesses
+- **[Jessica's Room](https://jessicasroom.co.uk/)**: custom online gift voucher system · `WordPress` `Stripe`
 - **[The Image to Text](https://theimagetotext.com/)**: extracts text from images, with PDF and document conversion tools · `Blade`
 - **[PDF Convertly](https://pdfconvertly.com/)**: online PDF conversion tool
 - **[ChampX Image to Text](https://champximagetotext.com/)**: extracts text from images in multiple languages · `JavaScript`
