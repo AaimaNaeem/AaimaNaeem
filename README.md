@@ -31,6 +31,7 @@
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" width="40" height="40">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/php/php-original.svg" alt="PHP" title="PHP" width="40" height="40">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/mysql/3E8EB5" alt="MySQL" title="MySQL" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/wordpress/2F8FBD" alt="WordPress" title="WordPress" width="40" height="40">&nbsp;
   <img src="https://cdn.simpleicons.org/elementor/D5366F" alt="Elementor" title="Elementor" width="40" height="40">&nbsp;
